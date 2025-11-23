@@ -73,7 +73,7 @@
                             </div>
                             <div class="bg-white dark:bg-dark-card p-4 rounded-xl border border-rose-100 dark:border-gray-800 hover:border-rose-300 transition">
                                 <div class="flex justify-between mb-1">
-                                    <span class="text-gray-700 dark:text-gray-200 font-semibold">SketchUp + Vray</span>
+                                    <span class="text-gray-700 dark:text-gray-200 font-semibold">SketchUp</span>
                                     <span class="text-yellow-500 font-bold">Advanced</span>
                                 </div>
                                 <div class="w-full bg-gray-200 rounded-full h-2 dark:bg-gray-700">
@@ -82,7 +82,7 @@
                             </div>
                              <div class="bg-white dark:bg-dark-card p-4 rounded-xl border border-rose-100 dark:border-gray-800 hover:border-rose-300 transition">
                                 <div class="flex justify-between mb-1">
-                                    <span class="text-gray-700 dark:text-gray-200 font-semibold">Ms. Project / RAB</span>
+                                    <span class="text-gray-700 dark:text-gray-200 font-semibold">Ms. Excel / RAB</span>
                                     <span class="text-green-600 font-bold">Intermediate</span>
                                 </div>
                                 <div class="w-full bg-gray-200 rounded-full h-2 dark:bg-gray-700">
